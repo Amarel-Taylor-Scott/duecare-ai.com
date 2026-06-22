@@ -1,0 +1,33 @@
+# Secrets / credentials (never commit)
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+
+# Runtime data
+.duecare/
+*.sqlite
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local tooling / generated indexes (not part of the project)
+.codegraph/
+.claude/
+.context.md
+.repo-manager-source.json
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
