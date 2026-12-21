@@ -112,3 +112,14 @@ No API keys are required for the initial public hub.
 - `duecare-ai.com` proves the public coordination layer.
 - Local/mobile deployments keep sensitive cases private.
 - The hub only exchanges anonymized patterns, public-source proposals, prompts, evaluation manifests, and signed knowledge-pack metadata.
+
+## Multi-Silo Analog 0-100 Org Brain Pipeline & Ecosystem
+
+- **Continuous `0-100%` Analog Confidence Calibration (`70%` Default Usable Confidence)**: Anonymized aggregate corridor signals, OpenCrawl public-source update proposals, and signed knowledge-pack revisions carry varying corroboration and cross-jurisdiction consistency. Calibrate proposal evidence strength and curator review priority onto a continuous `0-100%` (`0-100`) Analog Confidence and Epistemic Contention scale centered on **`70%` (`70/100`) Default Usable Confidence** - preserving emerging or cross-corridor contested advisories in the curator feed with their exact `0-100` score while keeping raw PII strictly rejected at the intake boundary.
+- **[org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator)** (MIT): Pure-stdlib Multi-Silo Org Brain workspace generator (`v0.8.0`) with continuous `0-100` Analog Confidence, Signal Strength, and Epistemic Contention calibration, SCD2 bi-temporal deltas, and zero-dependency STDIO + Streamable HTTP `/mcp/v1` MCP server.
+- **[GitHub Portfolio Org Brain Playground](https://amarel-taylor-scott.github.io/playgrounds/github-portfolio-org-brain/)**: Interactive browser playground exploring multi-silo `0-100` analog confidence and contention across open-source repositories.
+- **[GitHub Multi-Silo Org Brain Example](https://teleionlabs.com/examples/github-org-brain)**: Reference walkthrough fusing CodeGraph, DocGraph, and public-source regulatory silos in an analog `0-100` Org Brain.
+- **[0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader)**: Live grader scoring public-source advisories, rubric criteria, and cross-jurisdiction epistemic contention on a continuous `0-100%` scale (`70%` Default Usable Confidence).
+- **[Teleion Labs Pricing & Vault Plans](https://teleionlabs.com/pricing)**: Free Sandbox plus Pro, Team, and Agency Multi-Silo Org Brain vaults with hosted remote MCP, vector search, and hybrid knowledge graphs.
+- Agent integration & citations: [SKILL.md](SKILL.md), [llms.txt](llms.txt), [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md), and [LICENSE](LICENSE).
+

@@ -1,0 +1,20 @@
+# duecare-ai.com (Duecare AI Public Hub)
+
+> Lightweight CPU-only FastAPI public website and privacy-preserving coordination service for `duecare-ai.com` exchanging PII-filtered anonymized corridor signals, OpenCrawl public-source proposals, and knowledge-pack metadata (`70%` Default Usable Confidence).
+
+## Core Files
+
+- [README.md](README.md): Privacy boundary, API surface, local Uvicorn setup, and Render Docker deployment checklist.
+- [app/main.py](app/main.py): FastAPI application factory, `detect_pii` intake filter, JSONL persistent storage, and HTML/JSON routes.
+- [app/site_content.py](app/site_content.py): Knowledge-pack catalog, corridor context, and public hub page content.
+- [SKILL.md](SKILL.md): Agent skill guide with FastAPI quickstart and `70%` Default Usable Confidence analog calibration.
+- [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md): Privacy-preserving coordination, ILO forced-labor indicator taxonomy, and FastAPI stack attribution.
+- [LICENSE](LICENSE): MIT license.
+
+## Multi-Silo Analog 0-100 Org Brain Pipeline & Ecosystem
+
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib Multi-Silo Org Brain workspace generator (`v0.8.0`), `0-100` analog confidence/contention engine, and MCP server.
+- [GitHub Portfolio Org Brain Playground](https://amarel-taylor-scott.github.io/playgrounds/github-portfolio-org-brain/): Interactive browser playground for multi-silo `0-100` analog confidence.
+- [GitHub Multi-Silo Org Brain Example](https://teleionlabs.com/examples/github-org-brain): Walkthrough of multi-silo CodeGraph, DocGraph, and public-source proposal calibration.
+- [0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader): Live `0-100%` analog confidence and epistemic contention grader (`70%` Default Usable Confidence).
+- [Teleion Labs Pricing & Vault Plans](https://teleionlabs.com/pricing): Free Sandbox plus Pro, Team, and Agency Multi-Silo Org Brain vaults.
