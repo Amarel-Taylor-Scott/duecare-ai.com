@@ -7,7 +7,7 @@ Security fixes are applied to the latest `main`.
 ## Reporting a vulnerability
 
 Please **do not** open a public GitHub issue for security vulnerabilities.
-Email **amarel.taylor.s@gmail.com** with a description, reproduction steps, and
+Use [GitHub's private report form](https://github.com/Amarel-Taylor-Scott/duecare-ai.com/security/advisories/new) with a description, reproduction steps, and
 any suggested fix. You can expect an acknowledgement within a few days.
 
 ## Privacy & data handling

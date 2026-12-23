@@ -28,7 +28,7 @@ could reasonably be considered inappropriate.
 
 Community leaders are responsible for clarifying and enforcing our standards and
 will take appropriate corrective action. Instances of abuse may be reported to
-the maintainers at **amarel.taylor.s@gmail.com**. All complaints will be
+the maintainers through [GitHub's private report form](https://github.com/Amarel-Taylor-Scott/duecare-ai.com/security/advisories/new). All complaints will be
 reviewed and investigated promptly and fairly.
 
 ## Attribution
