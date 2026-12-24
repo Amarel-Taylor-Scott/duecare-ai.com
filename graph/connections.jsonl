@@ -1,0 +1,17 @@
+{"from": "github:Amarel-Taylor-Scott/duecare-ai.com", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/duecare-ai.com/README.md#dns-checklist", "to": "github:Amarel-Taylor-Scott/duecare-ai.com", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/duecare-ai.com/README.md#multi-silo-analog-0-100-org-brain-pipeline--ecosystem", "to": "github:Amarel-Taylor-Scott/duecare-ai.com", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/duecare-ai.com/README.md#relationship-to-the-gemma-4-submission", "to": "github:Amarel-Taylor-Scott/duecare-ai.com", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/duecare-ai.com/README.md#render-deployment", "to": "github:Amarel-Taylor-Scott/duecare-ai.com", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/duecare-ai.com/README.md#required-environment-variables", "to": "github:Amarel-Taylor-Scott/duecare-ai.com", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/duecare-ai.com/README.md#safety-boundary", "to": "github:Amarel-Taylor-Scott/duecare-ai.com", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/duecare-ai.com/README.md#what-the-hub-does", "to": "github:Amarel-Taylor-Scott/duecare-ai.com", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/duecare-ai.com/SKILL.md", "to": "github:Amarel-Taylor-Scott/duecare-ai.com", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/duecare-ai.com/app", "to": "github:Amarel-Taylor-Scott/duecare-ai.com", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/duecare-ai.com/app/__init__.py", "to": "github:Amarel-Taylor-Scott/duecare-ai.com", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/duecare-ai.com/app/main.py", "to": "github:Amarel-Taylor-Scott/duecare-ai.com", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/duecare-ai.com/app/site_content.py", "to": "github:Amarel-Taylor-Scott/duecare-ai.com", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/duecare-ai.com/docs", "to": "github:Amarel-Taylor-Scott/duecare-ai.com", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/duecare-ai.com/scripts", "to": "github:Amarel-Taylor-Scott/duecare-ai.com", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/duecare-ai.com/scripts/create_render_service.py", "to": "github:Amarel-Taylor-Scott/duecare-ai.com", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/duecare-ai.com/tests", "to": "github:Amarel-Taylor-Scott/duecare-ai.com", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
